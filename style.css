@@ -1,0 +1,1025 @@
+body 
+{
+    background-color: rgb(2, 2, 41);
+    color : white;
+    font-family: Arial;
+    margin: 0;
+    background-image: linear-gradient(rgba(0,0,20,0.35),rgba(0,0,20,0.35)), 
+                      url("images/galaxy.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+nav a
+{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+main
+{
+    text-align: center;
+    padding: 150px 20px;
+}
+main h1
+{
+    font-size: 45px;
+}
+main p
+{
+    font-size: 20px;
+}
+main a
+{
+    display: inline-block;
+    background-color: #180852;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-size: 16px;
+}
+.planets {
+    background-color: transparent;
+
+    background-image: linear-gradient(
+        to bottom,
+        rgba(8, 13, 37, 0) 0%,
+        rgba(8, 13, 37, 0.4) 35%,
+        #080D25 100%
+    );
+
+    text-align: center;
+    padding: 35px 30px 60px;
+}
+
+.planets h2 {
+    font-size: 32px;
+    color: white;
+}
+
+.planets > p {
+    color: lightgray;
+    font-size: 17px;
+}
+
+.planet-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.planet-card {
+    background-color: #151F42;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+}
+
+.planet-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.planet-card h3 {
+    font-size: 22px;
+}
+
+.planet-card p {
+    color: lightgray;
+}
+.planet-card 
+{
+    transition: 0.3s;
+}
+.planet-card:hover
+{
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #5141A5;
+}
+/* Hover effect for Explore button */
+
+main a {
+    transition: 0.3s;
+}
+
+main a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #5141A5;
+}
+
+nav a {
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #B9A5FF;
+    transform: translateY(-4px);
+    text-shadow: 0 0 10px #8B70FF;
+}
+
+.planet-card {
+    transition: 0.3s;
+}
+
+.planet-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #5141A5;
+}
+.galaxies {
+    background-color: #080D25;
+    text-align: center;
+    padding: 60px 30px;
+}
+
+.galaxies h2 {
+    font-size: 32px;
+    color: white;
+}
+
+.galaxies > p {
+    color: lightgray;
+    font-size: 17px;
+}
+
+.galaxy-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.galaxy-card {
+    background-color: #151F42;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.galaxy-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.galaxy-card h3 {
+    font-size: 22px;
+}
+
+.galaxy-card p {
+    color: lightgray;
+}
+
+.galaxy-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #5141A5;
+}
+
+.planet-intro {
+    text-align: center;
+    padding: 45px 30px 30px;
+    background-color: transparent;
+}
+
+.planet-intro h1 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.planet-intro p {
+    font-size: 18px;
+    color: lightgray;
+    max-width: 780px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.planets {
+    padding: 35px 30px 60px;
+}
+
+.planets h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.planets > p {
+    margin-top: 0;
+}
+.saturn-img {
+    mix-blend-mode: normal;
+}
+
+.planet-card {
+    text-align: center;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.planet-card summary {
+    list-style: none;
+}
+
+.planet-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.learn-more {
+    display: inline-block;
+    margin-top: 12px;
+    color: #B9A5FF;
+    font-weight: bold;
+}
+
+.planet-info {
+    border-top: 1px solid #5141A5;
+    margin-top: 18px;
+    padding-top: 15px;
+    text-align: left;
+}
+
+.planet-info h3 {
+    color: #B9A5FF;
+}
+
+.planet-info p,
+.planet-info li {
+    color: lightgray;
+    line-height: 1.7;
+}
+
+.planet-card[open] {
+    box-shadow: 0 0 20px #5141A5;
+}
+
+
+.galaxy-intro {
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 25px;
+}
+
+.galaxy-overlay {
+    max-width: 850px;
+}
+
+.galaxy-intro h1 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 8px black;
+}
+
+.galaxy-intro p {
+    font-size: 18px;
+    color: white;
+    max-width: 780px;
+    margin: 0 auto;
+    line-height: 1.7;
+    text-shadow: 0 2px 6px black;
+}
+
+
+.galaxy-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.galaxy-card {
+    background-color: #151F42;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    transition: 0.3s;
+}
+
+.galaxy-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.galaxy-card h3 {
+    font-size: 22px;
+    margin: 15px 0 10px;
+}
+
+.galaxy-card p {
+    color: lightgray;
+    line-height: 1.6;
+}
+
+.galaxy-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #5141A5;
+}
+.galaxy-page {
+    background-color: #080D25;
+
+    background-image:
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            rgba(8, 13, 37, 0.1) 55%,
+            #080D25 100%
+        ),
+        url("images/galaxy.jpg");
+
+    background-size: 100% 750px, 100% 750px;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+.galaxy-page header {
+    background-color: transparent;
+}
+main h1,
+.planet-intro h1,
+.galaxy-intro h1 {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+.galaxy-card {
+    text-align: center;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.galaxy-card summary {
+    list-style: none;
+}
+
+.galaxy-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.galaxy-info {
+    border-top: 1px solid #5141A5;
+    margin-top: 18px;
+    padding-top: 15px;
+    text-align: left;
+}
+
+.galaxy-info h3 {
+    color: #B9A5FF;
+}
+
+.galaxy-info p,
+.galaxy-info li {
+    color: lightgray;
+    line-height: 1.7;
+}
+
+.galaxy-card[open] {
+    box-shadow: 0 0 20px #5141A5;
+}
+
+.galaxy-types {
+    text-align: center;
+    padding: 60px 30px;
+    background-color: #080D25;
+}
+
+.galaxy-types h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.galaxy-types > p {
+    color: lightgray;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.types-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.type-card {
+    background-color: #151F42;
+    width: 260px;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.type-card h3 {
+    color: #B9A5FF;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.type-card p {
+    color: lightgray;
+    line-height: 1.7;
+}
+
+.type-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #5141A5;
+}
+/* Interesting Galaxy Facts Section */
+
+.galaxy-facts {
+    text-align: center;
+    padding: 60px 30px;
+    background-color: #080D25;
+}
+
+.galaxy-facts h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.facts-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.fact-card {
+    background-color: #151F42;
+    width: 260px;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.fact-card h3 {
+    color: #B9A5FF;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.fact-card p {
+    color: lightgray;
+    line-height: 1.7;
+}
+
+.fact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #5141A5;
+}
+footer {
+    background-color: #05091C;
+    text-align: center;
+    padding: 25px;
+    color: lightgray;
+    font-size: 14px;
+    border-top: 1px solid #5141A5;
+}
+
+footer p {
+    margin: 8px 0;
+}
+/* Exploration Hero Section */
+
+.exploration-hero {
+    background: transparent;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 25px;
+}
+
+.exploration-content {
+    max-width: 850px;
+    transform: translateY(-120px);
+}
+.exploration-hero h1 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 8px black;
+}
+
+.exploration-hero p {
+    font-size: 18px;
+    color: white;
+    line-height: 1.7;
+    text-shadow: 0 2px 6px black;
+}
+
+.exploration-page {
+    background-color: #080D25;
+    background-image:
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            rgba(8, 13, 37, 0.1) 55%,
+            #080D25 100%
+        ),
+        url("images/galaxy.jpg");
+
+    background-size: 100% 750px, 100% 750px;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+
+.exploration-page header {
+    background-color: transparent;
+}
+/* Famous Space Missions Section */
+.missions {
+    text-align: center;
+    padding: 10px 30px 60px;
+    background-color: #080D25;
+}
+.missions h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.missions > p {
+    color: lightgray;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.mission-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.mission-card {
+    background-color: #151F42;
+    width: 260px;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.mission-card h3 {
+    color: #B9A5FF;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: lightgray;
+    line-height: 1.7;
+}
+
+.mission-card span {
+    display: block;
+    color: #B9A5FF;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #5141A5;
+}
+/* Famous Space Telescopes Section */
+
+.telescopes {
+    text-align: center;
+    padding: 60px 30px;
+    background-color: #080D25;
+}
+
+.telescopes h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.telescopes > p {
+    color: lightgray;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.telescope-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.telescope-card {
+    background-color: #151F42;
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.telescope-card h3 {
+    color: #B9A5FF;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.telescope-card p {
+    color: lightgray;
+    line-height: 1.7;
+}
+
+.telescope-card span {
+    display: block;
+    color: #B9A5FF;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.telescope-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #5141A5;
+}
+/* Future of Space Exploration Section */
+
+.future-exploration {
+    text-align: center;
+    padding: 60px 30px;
+    background-color: #080D25;
+}
+
+.future-exploration h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.future-exploration > p {
+    color: lightgray;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.future-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.future-card {
+    background-color: #151F42;
+    width: 260px;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.future-card h3 {
+    color: #B9A5FF;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.future-card p {
+    color: lightgray;
+    line-height: 1.7;
+}
+
+.future-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #5141A5;
+}
+/* Gallery Page Background */
+
+.gallery-page {
+    background-color: #080D25;
+    background-image:
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            rgba(8, 13, 37, 0.1) 55%,
+            #080D25 100%
+        ),
+        url("images/galaxy.jpg");
+
+    background-size: 100% 750px, 100% 750px;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+
+.gallery-page header {
+    background-color: transparent;
+}.gallery-hero {
+    text-align: center;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 25px;
+}
+
+.gallery-hero h1 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 8px black;
+}
+
+.gallery-hero p {
+    font-size: 18px;
+    color: white;
+    max-width: 780px;
+    line-height: 1.7;
+    text-shadow: 0 2px 6px black;
+}
+/* Space Gallery Section */
+
+.space-gallery {
+    text-align: center;
+    padding: 60px 30px;
+    background-color: #080D25;
+}
+
+.space-gallery h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.space-gallery > p {
+    color: lightgray;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    background-color: #151F42;
+    padding: 15px;
+    border-radius: 15px;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.gallery-item h3 {
+    color: #B9A5FF;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #5141A5;
+}
+/* Responsive Gallery */
+
+@media (max-width: 900px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Contact Page Background */
+
+.contact-page {
+    background-color: #080D25;
+    background-image:
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            rgba(8, 13, 37, 0.1) 55%,
+            #080D25 100%
+        ),
+        url("images/galaxy.jpg");
+
+    background-size: 100% 750px, 100% 750px;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+
+.contact-page header {
+    background-color: transparent;
+}
+/* Contact Hero Section */
+
+.contact-hero {
+    text-align: center;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 25px;
+}
+
+.contact-hero h1 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 8px black;
+}
+
+.contact-hero p {
+    font-size: 18px;
+    color: white;
+    max-width: 780px;
+    line-height: 1.7;
+    text-shadow: 0 2px 6px black;
+}
+.contact-section {
+    background-color: #080D25;
+    padding: 60px 30px;
+    text-align: center;
+    color: white;
+}
+
+.contact-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact-section > p {
+    color: lightgray;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+.contact-section {
+    background-color: #080D25;
+    padding: 60px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+.contact-info {
+    text-align: center;
+    max-width: 750px;
+}
+
+.contact-info h2 {
+    font-size: 36px;
+    color: white;
+}
+
+.contact-info p {
+    color: lightgray;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.contact-form-container {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    padding: 35px;
+    width: 100%;
+    max-width: 550px;
+    box-sizing: border-box;
+}
+
+.contact-form-container h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.contact-form label {
+    color: white;
+    font-size: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    background-color: #151B38;
+    border: 1px solid #454B70;
+    border-radius: 7px;
+    color: white;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 13px;
+    background: linear-gradient(90deg, #6655C9, #3985D8);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+/* Contact and Gallery Hero Alignment */
+
+.contact-hero,
+.gallery-hero {
+    min-height: 250px;
+    padding: 20px 25px 50px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.contact-hero h1,
+.gallery-hero h1 {
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 0 2px 8px black;
+}
+/* Smooth Galaxy Background Blending */
+
+.contact-page,
+.gallery-page {
+    background-color: #080D25;
+
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(8, 13, 37, 0.05) 0%,
+            rgba(8, 13, 37, 0.20) 35%,
+            rgba(8, 13, 37, 0.65) 70%,
+            #080D25 100%
+        ),
+        url("images/galaxy.jpg");
+
+    background-size: 100% 900px, 100% 900px;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
